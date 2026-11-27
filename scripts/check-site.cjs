@@ -18,7 +18,7 @@ function walk(dir) {
   return fs.readdirSync(dir, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(path.join(dir, e.name)) : [path.join(dir, e.name)]);
 }
 const appFiles = walk(path.join(root, 'app'));
-const allowedAppFiles = new Set(['styles.css','integration.css','data.js','core.js','review-integration.js','views/workspace.js','views/intake.js','views/structure.js','views/review.js','views/review.css','views/reports.js','views/reports.css','views/rules.js','views/conflict-supplement.js','views/cooperation.js','views/cooperation.css']);
+const allowedAppFiles = new Set(['styles.css','integration.css','data.js','core.js','review-integration.js','views/workspace.js','views/intake.js','views/structure.js','views/review.js','views/review.css','views/reports.js','views/reports.css','views/rules.js','views/conflict-supplement.js','views/cooperation.js','views/cooperation.css','views/history.js','views/history.css']);
 for (const file of appFiles) {
   assert(allowedAppFiles.has(path.relative(path.join(root,'app'),file).split(path.sep).join('/')), 'File is not on the publication allowlist: '+file);
   assert(['.js', '.css'].includes(path.extname(file)), 'Unexpected published asset: ' + file);

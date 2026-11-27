@@ -4,8 +4,8 @@
   "files": [
     {
       "path": "index.html",
-      "sha256": "43d4f7c5e15dcb9b491b74cb66ef63c5637a7b9e7e058458ee88262614ae0833",
-      "bytes": 1275
+      "sha256": "9b55f57358136a1b55761efd779f493fd53b284517be9920af1ebffe75cba1a9",
+      "bytes": 1379
     },
     {
       "path": "app/styles.css",
@@ -14,8 +14,8 @@
     },
     {
       "path": "app/integration.css",
-      "sha256": "699fb43b0381f89d35dfa41cb79146560cb84e7e4591d4bfaefb0ea890d8b7ce",
-      "bytes": 1131
+      "sha256": "f69c41520899b52e6cce3f40f22495463c5b929f2fb900f0cce7f7adf4737b70",
+      "bytes": 1420
     },
     {
       "path": "app/data.js",
@@ -24,8 +24,8 @@
     },
     {
       "path": "app/core.js",
-      "sha256": "abb92a17b9b58f117fad2352ec4a62e7062b3174d778fe538f44032df111d7eb",
-      "bytes": 8087
+      "sha256": "4dcc28b4cc9c91b31e1ba25e67eda3b6ebac81365546e8980930402d6a8dd809",
+      "bytes": 9155
     },
     {
       "path": "app/review-integration.js",
@@ -34,8 +34,8 @@
     },
     {
       "path": "app/views/workspace.js",
-      "sha256": "c9741a8215bdfddac8cd3fee31d2c663774b9e04b29673065123fbd2de83f5f5",
-      "bytes": 5325
+      "sha256": "da9a17502a582ce964bb412f5d23fea51551d95e219270ee98ae1455b2acbc17",
+      "bytes": 6241
     },
     {
       "path": "app/views/intake.js",
@@ -79,13 +79,23 @@
     },
     {
       "path": "app/views/cooperation.js",
-      "sha256": "6509dcb3de24f155a7b468b42ff32ff6f25716d5a14034d7bdcd9bf61b4b5658",
-      "bytes": 31005
+      "sha256": "4fae057eff9eb4f02a7ea44e1bc3f12c5ea124cf3a96a2032738a238273187f1",
+      "bytes": 31345
     },
     {
       "path": "app/views/cooperation.css",
       "sha256": "8e4082088521d468a7bfeaf7ca9a3a29fcb48a689766570cdbb066bd41e7c06e",
       "bytes": 22805
+    },
+    {
+      "path": "app/views/history.js",
+      "sha256": "3fafee008edc342a7d4aa115699bdf108fb68be5022fd4b22343c3ebf1543add",
+      "bytes": 19546
+    },
+    {
+      "path": "app/views/history.css",
+      "sha256": "a07e6643cff1629d883e479eda8f1798a149c14073d596ec1c42f2284c14a8b0",
+      "bytes": 6241
     }
   ]
 }

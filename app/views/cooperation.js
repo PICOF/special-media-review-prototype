@@ -35,7 +35,8 @@
   }
   function current(a) { var c = ensure(a); return c.runs[c.activeScenario]; }
   function record(a, run, text) {
-    var event = { at: stamp(), scenario: run.scenario, v: run.v, r: run.r, text: text };
+    var snapshot=copy({caseId:'C19-DEMO',scenario:{id:run.scenario,title:fixture(run.scenario).title},v:run.v,r:run.r,status:run.status,evidence:run.evidence,outputs:run.outputs,adopted:run.adopted,rule:run.rule,corrections:run.corrections,supplements:run.supplements});
+    var event = { id:'FV-'+Date.now()+'-'+ensure(a).events.length, at: stamp(), scenario: run.scenario, v: run.v, r: run.r, text: text, snapshot:snapshot };
     run.events.push(event);
     ensure(a).events.push(copy(event));
   }
