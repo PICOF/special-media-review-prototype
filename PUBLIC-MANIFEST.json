@@ -1,0 +1,91 @@
+{
+  "date": "2026-11-27",
+  "scope": "synthetic frontend only",
+  "files": [
+    {
+      "path": "index.html",
+      "sha256": "43d4f7c5e15dcb9b491b74cb66ef63c5637a7b9e7e058458ee88262614ae0833",
+      "bytes": 1275
+    },
+    {
+      "path": "app/styles.css",
+      "sha256": "8680a8e3c820183e850b2055af45efe779231e6d5707b6c51878a9b7ea749c31",
+      "bytes": 15289
+    },
+    {
+      "path": "app/integration.css",
+      "sha256": "699fb43b0381f89d35dfa41cb79146560cb84e7e4591d4bfaefb0ea890d8b7ce",
+      "bytes": 1131
+    },
+    {
+      "path": "app/data.js",
+      "sha256": "5c50449aafc47b2c4979a26f64e102a84a3468de1f89f9fd9b2eab1722b14a46",
+      "bytes": 1999
+    },
+    {
+      "path": "app/core.js",
+      "sha256": "abb92a17b9b58f117fad2352ec4a62e7062b3174d778fe538f44032df111d7eb",
+      "bytes": 8087
+    },
+    {
+      "path": "app/review-integration.js",
+      "sha256": "e8531e9ae0f4e1429f4264bd69bbf101af2478d476f9aae8677290712c25782d",
+      "bytes": 888
+    },
+    {
+      "path": "app/views/workspace.js",
+      "sha256": "c9741a8215bdfddac8cd3fee31d2c663774b9e04b29673065123fbd2de83f5f5",
+      "bytes": 5325
+    },
+    {
+      "path": "app/views/intake.js",
+      "sha256": "600ab0436a1b5be95f2474fa6682e588a2abb6d4dbf4b18939d3dce2cd453c9e",
+      "bytes": 6148
+    },
+    {
+      "path": "app/views/structure.js",
+      "sha256": "f49d4933702a3e5bd685c18774abe7f38ba2f8455980a617d64bfb716551686a",
+      "bytes": 5102
+    },
+    {
+      "path": "app/views/review.js",
+      "sha256": "e91efc3d6562d99faa2d3a690ceabe42254d1043376b5dddc57f3220761bb6d4",
+      "bytes": 26660
+    },
+    {
+      "path": "app/views/review.css",
+      "sha256": "2319e2e701beab2079339f9a79a7008948726a3da05d7b6d696df708b22a04e1",
+      "bytes": 11561
+    },
+    {
+      "path": "app/views/reports.js",
+      "sha256": "9f9e6019088555bf77b68f76802141bff36e4a9056f7b8603a63186843a0d028",
+      "bytes": 32972
+    },
+    {
+      "path": "app/views/reports.css",
+      "sha256": "cd6269a382d71b465f2f47487bbd5a15b9e17d242a5b8a4eaae6c15e17969c5e",
+      "bytes": 11677
+    },
+    {
+      "path": "app/views/rules.js",
+      "sha256": "2a7df64bb93ac3504d5d4a7f2aba41eb4cba835b982c9fced7f072fea0a4eb2d",
+      "bytes": 3601
+    },
+    {
+      "path": "app/views/conflict-supplement.js",
+      "sha256": "c8148396aed0ec364aab8269579d401bfda35e896c325afbb5c399ec53611018",
+      "bytes": 3753
+    },
+    {
+      "path": "app/views/cooperation.js",
+      "sha256": "6509dcb3de24f155a7b468b42ff32ff6f25716d5a14034d7bdcd9bf61b4b5658",
+      "bytes": 31005
+    },
+    {
+      "path": "app/views/cooperation.css",
+      "sha256": "8e4082088521d468a7bfeaf7ca9a3a29fcb48a689766570cdbb066bd41e7c06e",
+      "bytes": 22805
+    }
+  ]
+}
